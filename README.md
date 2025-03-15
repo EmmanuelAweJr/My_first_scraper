@@ -2,19 +2,23 @@
 ***
 
 ## Task
-TODO - What is the problem? And where is the challenge?
+Build a simple Python scraper that fetches trending repositories from a static URL, extracts the repository information, and outputs a CSV of the top 25 trending GitHub repositories. 
+The challenge is to correctly parse the HTML and transform the data into a structured CSV format.
 
 ## Description
-TODO - How have you solved the problem?
+This project is divided into four clear steps:
+
+Request: Use the requests library to fetch HTML content from a given URL.
+Extract: Parse the HTML using beautifulsoup4 to locate the elements that contain repository information.
+Transform: Process these HTML elements to extract details such as the developer name, repository name, and number of stars.
+Format: Convert the extracted data into a CSV string with appropriate headers.
+The solution demonstrates basic web scraping techniques in Python and emphasizes simplicity and clarity, making it perfect for beginners.
 
 ## Installation
-TODO - How to install your project? npm install? make? make re?
+pip install requests beautifulsoup4
 
 ## Usage
-TODO - How does it work?
-```
-./my_project argument1 argument2
-```
+python my_scraper.py
 
 ### The Core Team
 
